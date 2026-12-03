@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de expresiones regulares</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/expreciones.css">
+</head>
+<body>
+
+<header>
+  <h1>Laboratorio de expresiones regulares</h1>
+  <p>Valida datos y prueba tus propios patrones con JavaScript</p>
+</header>
+
+<main>
+
+
+<section>
+  <h2>1. Formulario con validación propia</h2>
+  <p class="intro">Cada campo se valida con una expresión regular. No se usan <code>required</code>, <code>type="email"</code> ni <code>pattern</code>.</p>
+  <form id="formulario" novalidate>
+    <div id="campos"></div>
+    <button type="submit">Validar todo</button>
+    <button type="reset" class="gris">Limpiar</button>
+  </form>
+  <p id="resultado-form"></p>
+</section>
+
+
+<section>
+  <h2>2. Probador libre</h2>
+
+  <label for="ejemplo">Cargar un ejemplo</label>
+  <select id="ejemplo">
+    <option value="">-- Elige uno --</option>
+    <option value="0">Correos electrónicos</option>
+    <option value="1">Teléfonos de El Salvador</option>
+    <option value="2">Fechas dd/mm/aaaa</option>
+    <option value="3">Hashtags</option>
+  </select>
+
+  <label for="patron">Patrón (sin las barras)</label>
+  <input type="text" id="patron" value="\d+" spellcheck="false">
+
+  <div class="flags">
+    <label><input type="checkbox" value="i"> i (ignorar mayúsculas)</label>
+    <label><input type="checkbox" value="m"> m (multilínea)</label>
+  </div>
+
+  <label for="texto">Texto de prueba</label>
+  <textarea id="texto" spellcheck="false">Hay 3 gatos y 12 perros en la casa 45.</textarea>
+
+  <p id="conteo"></p>
+  <div class="resultado" id="vista"></div>
+
+  <label for="reemplazo">Reemplazar por (opcional)</label>
+  <input type="text" id="reemplazo" placeholder="Ejemplo: [oculto]">
+  <div class="resultado" id="vista-reemplazo"></div>
+</section>
+
+
+<section>
+  <h2>3. Herramientas para probar expresiones regulares</h2>
+  <p><a href="https://regex101.com" target="_blank" rel="noopener">regex101.com</a>: explica cada parte del patrón.</p>
+  <p><a href="https://regexr.com" target="_blank" rel="noopener">regexr.com</a>: resalta coincidencias y trae referencia de símbolos.</p>
+  <p><a href="https://regexper.com" target="_blank" rel="noopener">regexper.com</a>: dibuja el patrón como un diagrama.</p>
+</section>
+
+</main>
+
+<script src="js/expresiones regulares.js"></script>
+</body>
+</html>
